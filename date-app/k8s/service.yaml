@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: date-app-service
+spec:
+  selector:
+    app: date-app
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 5000
+  type: NodePort
